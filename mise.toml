@@ -1,0 +1,9 @@
+[tools]
+helm = "latest"
+pipx = "latest"
+pre-commit = "latest"
+python = "latest"
+
+
+[hooks]
+enter = "bash ./scripts/setup_project"
