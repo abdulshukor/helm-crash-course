@@ -1,5 +1,6 @@
 [tools]
 helm = "latest"
+k3d = "latest"
 pipx = "latest"
 pre-commit = "latest"
 python = "latest"
